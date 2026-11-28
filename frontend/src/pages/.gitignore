@@ -1,0 +1,32 @@
+
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# Uploaded files
+uploads/
+temp/
+
+# Operating system
+.DS_Store
+Thumbs.db
